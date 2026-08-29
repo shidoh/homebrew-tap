@@ -5,21 +5,21 @@
 class MkAddrlistGenerator < Formula
   desc "MikroTik Address List Generator"
   homepage "https://github.com/shidoh/mk-addrlist-generator"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.5/mk-addrlist-generator_0.0.5_darwin_x86_64.tar.gz"
-      sha256 "b13e9350965c93f51025a5a1d6bb6c5c403cd6eae965813bcc417229775461b6"
+      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.6/mk-addrlist-generator_0.0.6_darwin_x86_64.tar.gz"
+      sha256 "5475b82bdf7b5a6d5e3a41cc43c887e5fc857385ce124a120efd27c3bb3642d7"
 
       define_method(:install) do
         bin.install "mk-addrlist-generator"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.5/mk-addrlist-generator_0.0.5_darwin_arm64.tar.gz"
-      sha256 "22fac5799ce691d75d310b288f7c245c59c4f26fa2713e5491efc0fefda0fa73"
+      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.6/mk-addrlist-generator_0.0.6_darwin_arm64.tar.gz"
+      sha256 "29c5c6dcd28ba471c7d2642077a0a989ffc691983c34271c8b8ca96c1897661e"
 
       define_method(:install) do
         bin.install "mk-addrlist-generator"
@@ -29,15 +29,15 @@ class MkAddrlistGenerator < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.5/mk-addrlist-generator_0.0.5_linux_x86_64.tar.gz"
-      sha256 "39a85a2f899af43641eee395cd92500f6b0a2ab9732b51aef988a8642d1704b7"
+      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.6/mk-addrlist-generator_0.0.6_linux_x86_64.tar.gz"
+      sha256 "e3ce17469da5cb6b45e06e5a32d07d5dd6ad7e471a7bf9c33b4b5e54c8c1436d"
       define_method(:install) do
         bin.install "mk-addrlist-generator"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.5/mk-addrlist-generator_0.0.5_linux_arm64.tar.gz"
-      sha256 "dc13fa3e358c9b2b56f7fe011e5088756c2dfc5c4d579b45bcb6693928a5a4a7"
+      url "https://github.com/shidoh/mk-addrlist-generator/releases/download/v0.0.6/mk-addrlist-generator_0.0.6_linux_arm64.tar.gz"
+      sha256 "06888dbe12bf6ab60850ee2b6ffa90fac4cd2cd3a664fc40f25bca13165de983"
       define_method(:install) do
         bin.install "mk-addrlist-generator"
       end
